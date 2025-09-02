@@ -1,0 +1,109 @@
+*,
+html {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #12372a;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+header {
+  display: flex;
+  justify-content: center;
+  width: 30vw;
+  margin: 2rem auto;
+  border-radius: 2rem;
+  padding: 0.5rem 1rem;
+}
+
+nav {
+  gap: 1rem;
+  display: flex;
+}
+
+nav button {
+  padding: 0.8rem 1.5rem;
+  border-radius: 3rem;
+  background-color: transparent;
+  font-size: clamp(1rem, calc(1rem + 0.5vw), 2rem);
+  color: white;
+  border: none;
+  outline: 1px solid wheat;
+  transition: scale 0.3s ease;
+  font-style: italic;
+}
+
+nav button:hover {
+  outline: 3px solid wheat;
+  scale: 1.1;
+}
+
+#content {
+  flex-grow: 1;
+}
+
+.hero {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+  padding-bottom: 5rem;
+}
+
+.heroText {
+  display: flex;
+  flex-direction: column;
+  text-align: center;
+  color: white;
+}
+
+.heroText h3 {
+  font-size: clamp(2rem, calc(3rem + 3.5vw), 3rem);
+  margin-bottom: -2rem;
+}
+
+.heroText h1 {
+  font-size: clamp(5rem, calc(5rem + 3.5vw), 10rem);
+}
+
+.heroText p {
+  font-size: clamp(1rem, calc(1rem + 1.5vw), 2rem);
+  letter-spacing: 3px;
+}
+
+.hero img {
+  display: block;
+  height: 500px;
+  filter: drop-shadow(15px 15px 5px #222);
+}
+
+/* 
+################################# MENU ####################################
+ */
+
+.menu {
+  width: 50vw;
+  background-color: antiquewhite;
+  min-height: 70vh;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  margin-bottom: 3rem;
+  border-radius: 1rem;
+}
+
+.menuItem {
+  background-color: #12372a;
+  color: aliceblue;
+}
+
+.menuImg {
+  height: 100px;
+  aspect-ratio: 1/1;
+  object-fit: cover;
+}
