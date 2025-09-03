@@ -1,14 +1,24 @@
-const menu = document.createElement("div");
+const menuContainer = document.createElement("div");
 
-menu.classList.add("menu");
+menuContainer.classList.add("menuContainer");
+
+const heading = document.createElement("h1");
+heading.textContent = "Our Menu";
+heading.classList.add("menuHeading");
+menuContainer.appendChild(heading);
+
+const menuGrid = document.createElement("div");
+menuGrid.classList.add("menu");
+menuContainer.appendChild(menuGrid);
 
 function createMenuItem(burger) {
   const burgerItem = document.createElement("div");
+  burgerItem.classList.add("menuItem");
   const title = document.createElement("h2");
   const subTitle = document.createElement("p");
   const price = document.createElement("p");
   title.textContent = burger.title;
-  subTitle.textContent = burger.subTitle;
+  subTitle.textContent = burger.subtitle;
   price.textContent = burger.price;
   const burgerTextDiv = document.createElement("div");
 
@@ -60,7 +70,7 @@ const burgers = [
 ];
 
 burgers.forEach((burger) => {
-  menu.appendChild(createMenuItem(burger));
+  menuGrid.appendChild(createMenuItem(burger));
 });
 
-export default menu;
+export default menuContainer;
