@@ -3,6 +3,10 @@ import hero from "./home";
 import menuContainer from "./menu";
 import aboutContainer from "./about";
 
+if (process.env.NODE_ENV !== "production") {
+  console.log("Looks like we are in development mode!");
+}
+
 const content = document.getElementById("content");
 
 content.appendChild(hero);
